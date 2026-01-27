@@ -8,3 +8,6 @@
 - Crystallo's hitbox is weird
 - Air Tux and Ice Tux act weird (no sliding animation, no running animation which should just be walking animation)
 - Bonus Blocks need to be reverted to 0.6.3
+- Swimming Fish hitbox is weird
+- Harmless Fish needs new images (i can do this, i think)
+- Chasing Fish needs new images (i'm not sure the notice and chase images will look good but the normal swimming image will be taken from the snow tiles)
