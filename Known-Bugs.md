@@ -3,7 +3,7 @@
 - Yeti Stalactite doesn't show properly in-game
 - Leafshot Squished animation appears inside the ground
 - Ghoul doesn't have a fading animation
-= Ghoul's hitbox is weird
+- Ghoul's hitbox is weird
 - Crystallo's hitbox is weird
 - Air Tux and Ice Tux act weird (no sliding animation, no running animation which should just be walking animation)
 - Swimming Fish hitbox is weird
