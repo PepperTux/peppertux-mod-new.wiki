@@ -13,3 +13,5 @@
 - Chasing Fish needs new images (i'm not sure the notice and chase images will look good but the normal swimming image will be taken from the snow tiles)
 - Tux's swimming animations doesn't work
 - Small Tux's idle animation keeps repeating
+- Logo is SuperTux instead of PepperTux
+- Tux's climbing animations doesn't work
