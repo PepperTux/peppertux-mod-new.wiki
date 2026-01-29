@@ -14,3 +14,4 @@
 - Tux's climbing animations doesn't work
 - Info block in objects.stoi needs to be fixed (Will be ignored until the first major version unless it annoys me too much)
 - Offsets of enemies with ice overlays need to be fixed (Will be ignored until Milestone 2)
+- Earth Tux rock doesn't exist and he uses walking animation instead of becoming a rock (Will be ignored until Milestone 2)
