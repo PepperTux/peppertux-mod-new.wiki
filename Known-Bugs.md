@@ -4,7 +4,6 @@
 - Ghoul doesn't have a fading animation (Will be ignored until Milestone 2)
 - Ghoul's hitbox is weird (Will be ignored until Milestone 2)
 - Ice Tux acts weird (no sliding animation, no running animation which should just be walking animation) (Will be ignored until Milestone 2)
-- Harmless Fish needs new images (i can do this, i think)
 - Chasing Fish needs new images (i'm not sure the notice and chase images will look good but the normal swimming image will be taken from the snow tiles)
 - Tux's swimming animations doesn't work
 - Small Tux's idle animation keeps repeating
