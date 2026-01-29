@@ -1,10 +1,10 @@
 - Kamikaze Snowball's squished animation appears above the ground
-- Both Iceblocks realization that they can move again animation appears above the ground
-- Yeti Stalactite doesn't show properly in-game
-- Leafshot Squished animation appears inside the ground
+- Both Iceblocks realization that they can move again animation appears above the ground (Unable to be fixed right now?)
+- Yeti Stalactite doesn't show properly in-game (Will likely be ignored since it's only for one level that's already made)
+- Leafshot Squished animation appears inside the ground (Will be ignored until Milestone 2)
 - Ghoul doesn't have a fading animation (Will be ignored until Milestone 2)
 - Ghoul's hitbox is weird (Will be ignored until Milestone 2)
-- Air Tux and Ice Tux act weird (no sliding animation, no running animation which should just be walking animation)
+- Air Tux and Ice Tux act weird (no sliding animation, no running animation which should just be walking animation) (Ice Tux will be ignored until Milestone 2)
 - Swimming Fish hitbox is weird
 - Harmless Fish needs new images (i can do this, i think)
 - Chasing Fish needs new images (i'm not sure the notice and chase images will look good but the normal swimming image will be taken from the snow tiles)
@@ -12,5 +12,5 @@
 - Small Tux's idle animation keeps repeating
 - Logo is SuperTux instead of PepperTux
 - Tux's climbing animations doesn't work
-- Info block in objects.stoi needs to be fixed
+- Info block in objects.stoi needs to be fixed (Will be ignored until the first major version unless it annoys me too much)
 - Offsets of enemies with ice overlays need to be fixed (Will be ignored until Milestone 2)
