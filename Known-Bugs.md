@@ -13,3 +13,4 @@
 - Small Tux's idle animation keeps repeating
 - Logo is SuperTux instead of PepperTux
 - Tux's climbing animations doesn't work
+- Info block in objects.stoi needs to be fixed
