@@ -2,8 +2,8 @@
 - Both Iceblocks realization that they can move again animation appears above the ground
 - Yeti Stalactite doesn't show properly in-game
 - Leafshot Squished animation appears inside the ground
-- Ghoul doesn't have a fading animation
-- Ghoul's hitbox is weird
+- Ghoul doesn't have a fading animation (Will be ignored until Milestone 2)
+- Ghoul's hitbox is weird (Will be ignored until Milestone 2)
 - Air Tux and Ice Tux act weird (no sliding animation, no running animation which should just be walking animation)
 - Swimming Fish hitbox is weird
 - Harmless Fish needs new images (i can do this, i think)
@@ -13,3 +13,4 @@
 - Logo is SuperTux instead of PepperTux
 - Tux's climbing animations doesn't work
 - Info block in objects.stoi needs to be fixed
+- Offsets of enemies with ice overlays need to be fixed (Will be ignored until Milestone 2)
