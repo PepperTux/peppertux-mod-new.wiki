@@ -1,10 +1,19 @@
-- Both Iceblocks realization that they can move again animation appears above the ground (Unable to be fixed right now?)
-- Yeti Stalactite doesn't show properly in-game (Will likely be ignored since it's only for one level that's already made)
-- Leafshot Squished animation appears inside the ground (Will be ignored until Milestone 2)
-- Ghoul doesn't have a fading animation (Will be ignored until Milestone 2)
-- Ghoul's hitbox is weird (Will be ignored until Milestone 2)
-- Ice Tux acts weird (no sliding animation, no running animation which should just be walking animation) (Will be ignored until Milestone 2)
-- Small Tux's idle animation keeps repeating
+# Will be fixed for Milestone 1.5
 - Logo is SuperTux instead of PepperTux
-- Offsets of enemies with ice overlays need to be fixed (Will be ignored until Milestone 2)
-- Earth Tux rock doesn't exist and he uses walking animation instead of becoming a rock (Will be ignored until Milestone 2)
+
+# Will be fixed for Milestone 2
+- Offsets of enemies with ice overlays need to be fixed
+- Earth Tux rock doesn't exist and he uses walking animation instead of becoming a rock
+- Leafshot Squished animation appears inside the ground
+- Ghoul doesn't have a fading animation
+- Ghoul's hitbox is weird
+- Ice Tux acts weird (no sliding animation, no running animation which should just be walking animation)
+
+# Will be ignored until Milestone 5 / First Major Version
+- Small Tux doesn't have an idle animation anymore
+
+# Unable to be fixed right now?
+- Both Iceblocks realization that they can move again animation appears above the ground
+
+# Will likely be ignored
+- Yeti Stalactite doesn't show properly in-game (Will likely be ignored since it's only for one level that's already made)
