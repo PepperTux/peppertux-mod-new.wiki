@@ -1,5 +1,5 @@
 # Will be fixed for Milestone 1.5
-- Logo is SuperTux instead of PepperTux
+Nothing now!
 
 # Will be fixed for Milestone 2
 - Offsets of enemies with ice overlays need to be fixed
