@@ -1,5 +1,5 @@
 # Will be fixed for Milestone 1.5
-- Remove Cutscenes (grumbel moment)
+Nothing!
 
 # Will be fixed for v0.1.6 / Milestone 1.6
 - Fix Penny (0.1.6, cutscenes will be removed for 0.1.5)
