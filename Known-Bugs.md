@@ -2,7 +2,7 @@
 Nothing!
 
 # Will be fixed for v0.1.6 / Milestone 1.6
-- Turn Yeti into old Yeti or make new Yeti
+Nothing!
 
 # Will be fixed for Milestone 2
 - Offsets of enemies with ice overlays need to be fixed
