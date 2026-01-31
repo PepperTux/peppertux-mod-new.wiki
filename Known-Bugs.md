@@ -1,5 +1,5 @@
 # Will be fixed for Milestone 1.5
-- Fix switches in Platforming
+Nothing!
 
 # Will be fixed for v0.1.6 / Milestone 1.6
 - Fix Penny (0.1.6, cutscenes have been removed for 0.1.5)
@@ -17,6 +17,9 @@
 
 # Will be ignored until Milestone 5 / First Major Version
 - Small Tux doesn't have an idle animation anymore
+
+# Will be fixed at any time
+- Update Yeti images
 
 # Unable to be fixed right now?
 - Both Iceblocks realization that they can move again animation appears above the ground
