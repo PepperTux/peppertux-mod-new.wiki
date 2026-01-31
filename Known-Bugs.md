@@ -5,6 +5,7 @@
 - Fix Penny (0.1.6, cutscenes will be removed for 0.1.5)
 - Update Nolok (0.1.6, cutscenes will be removed for 0.1.5)
 - Fix and add cutscenes
+- Update Bridge In The Sky to not start right outside the cave
 
 # Will be fixed for Milestone 2
 - Offsets of enemies with ice overlays need to be fixed
