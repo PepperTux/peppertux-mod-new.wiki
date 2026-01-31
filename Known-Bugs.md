@@ -1,6 +1,10 @@
 # Will be fixed for Milestone 1.5
-- Trampolines And Hills' second secret area is impossible to get out of as Big Tux / Fire Tux
-- Unstable Ice has a tiling error around the part with a lot of coins and a trampoline
+- Remove Cutscenes (grumbel moment)
+
+# Will be fixed for v0.1.6 / Milestone 1.6
+- Fix Penny (0.1.6, cutscenes will be removed for 0.1.5)
+- Update Nolok (0.1.6, cutscenes will be removed for 0.1.5)
+- Fix and add cutscenes
 
 # Will be fixed for Milestone 2
 - Offsets of enemies with ice overlays need to be fixed
