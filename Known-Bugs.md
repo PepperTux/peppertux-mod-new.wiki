@@ -1,5 +1,7 @@
 # Will be fixed for Milestone 1.5
-Nothing now!
+- Trampolines And Hills' second secret area is impossible to get out of as Big Tux / Fire Tux
+- Fire Tux's swimming animation is missing the boost animation
+- Unstable Ice has a tiling error around the part with a lot of coins and a trampoline
 
 # Will be fixed for Milestone 2
 - Offsets of enemies with ice overlays need to be fixed
