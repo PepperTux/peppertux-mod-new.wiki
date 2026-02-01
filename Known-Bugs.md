@@ -5,6 +5,7 @@ Nothing!
 Nothing!
 
 # Will be fixed for Milestone 2
+- Big Tux's idle animation keeps repeating
 - Offsets of enemies with ice overlays need to be fixed
 - Earth Tux rock doesn't exist and he uses walking animation instead of becoming a rock
 - Leafshot Squished animation appears inside the ground
