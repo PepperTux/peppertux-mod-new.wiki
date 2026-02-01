@@ -27,7 +27,7 @@ One of the Halloween enemies, Fat Bat, will be used for the Ghost Forest.
 
 # New Tiles
 Along with all the tiles already in the mod, there will be some new tiles too.
-* Wallstone
+* Wallstone (Finished)
 
 # Boss
 ## Ghost Tree
