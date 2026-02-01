@@ -57,6 +57,7 @@ There needs to be new tiles, obviously.
 - [x] Palm Tree (Made by FilipOK
 - [x] Beach Rocks (Brown versions of certain forest rocks)
 - [ ] Jungle
+- [ ] Jungle decorations (like vines, various plants, moss, and whatever would be nice and would add to the jungle)
 - [ ] Mud
 - [ ] Volcano
 - [ ] Totem Ruins (They're made out of wood, but some things in the Totem Ruins could be made out of gold?)
