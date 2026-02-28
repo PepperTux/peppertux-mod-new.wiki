@@ -1,14 +1,12 @@
 # Overview
 The goal of Milestone 4 is to add the final main world, Snow Mountain, to PepperTux.
 
-Also, Secret Desert is Milestone 5. It's not considered a main world.
-
 # Story
 ## Before The Peak (Part 1)
-After getting through the final Tropical Island level, Tux has to find the Snow Mountain. He does this after finding a helicopter that he crashes into the side of the mountain, but at least he's almost at the peak! He has to go through a few levels, avoiding Old Bombs and Haywires while making sure he doesn't fall.
+After getting through the final Deserted Island level, Tux has to find the Snow Mountain. He does this after finding a helicopter that he crashes into the side of the mountain, but at least he's almost at the peak! He has to go through a few levels, avoiding Old Bombs and Haywires while making sure he doesn't fall.
 
 ## At The Peak (Part 2)
-When Tux arrives at the peak, he comes across a bridge that Nolok is standing on. He manages to contain his anger, as he looks at Nolok and realizes it'd be a stupid idea to attack him now. Nolok says some stuff about how he's been waiting for Tux (this is a lie, Tux knows this), and leaves after explaining how Tux needs 5 keys.
+When Tux arrives at the peak, he comes across a bridge that Nolok is standing on. He looks at Nolok and realizes it'd be a stupid idea to attack him now. Nolok says some stuff about how he's been waiting for Tux (this is a lie, Tux knows this), and leaves after explaining how Tux needs 5 keys.
 
 When Nolok leaves, Tux starts going to the different levels to find the keys to unlock the castle. He gets through a river of water on the mountain, a cave under the mountain, a forest, a river of lava on the mountain, and eventually he finds all 5 keys in the previously mentioned levels.
 
@@ -37,7 +35,7 @@ Walking Ball is a simple Snail replacement. It is a walking metal ball with glas
 - [ ] Key In The Sky (Air key level theme)
 - [ ] Mountain River (Water key level theme)
 - [ ] Under The Peak (Earth key level theme)
-- [x] The Mountain's Forest (Wood key level theme)
+- [x] The Mountain's Forest (Wood key level theme) (Made by FilipOK)
 - [ ] Lava On The Mountain (Fire key level theme)
 - [x] Nolok's Castle (Castle level theme)
 - [ ] Factory (Made by Wansti, will likely be updated by Vaesea) (Bomb factory level theme)
