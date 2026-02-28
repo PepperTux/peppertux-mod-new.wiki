@@ -1,3 +1,6 @@
+# Information
+This milestone design document is outdated! Please read the new one instead (when it's made)
+
 # Overview
 The goal of Milestone 3 is to add another world, the Tropical Island, to PepperTux.
 
