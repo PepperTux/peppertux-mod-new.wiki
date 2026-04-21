@@ -17,9 +17,6 @@ Nothing!
 # Will be ignored until Milestone 5 / First Major Version
 - Small Tux doesn't have an idle animation anymore
 
-# Will be fixed at any time
-- Update Yeti images
-
 # Unable to be fixed right now?
 - Both Iceblocks realization that they can move again animation appears above the ground
 
