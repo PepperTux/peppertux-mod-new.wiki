@@ -24,4 +24,4 @@ Nothing!
 - Both Iceblocks realization that they can move again animation appears above the ground
 
 # Will likely be ignored
-- Yeti Stalactite doesn't show properly in-game (Will likely be ignored since it's only for one level that's already made)
+- Yeti Stalactite doesn't show properly in the editor (Will likely be ignored since it's only for one level that's already made)
