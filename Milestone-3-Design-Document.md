@@ -53,8 +53,8 @@ Because the worldmap needs tiles too.
 # Music
 And finally, the desert needs music.
 - [ ] Worldmap
+- [x] Saharan Penguin (SuperTux, will be used as a morning song)
 - [x] Bazaar (OpenGameArt, will be used as a morning song)
-- [ ] Morning 2 (Not made yet, name is a placeholder)
 - [ ] Evening (Not made yet, name is a placeholder)
 - [x] Prairie Nights (OpenGameArt, will be used as a night song)
 - [ ] Night 2 (Not made yet, name is a placeholder)
