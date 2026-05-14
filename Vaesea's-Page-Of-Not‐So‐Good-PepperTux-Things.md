@@ -10,7 +10,7 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 - Platforms In The Unswimmable River is bad and should be moved to some sort of bonus world or Forest World.
 - The levels are pretty boring. Too late to fix this, will probably wait until Milestone 4.
 - Night Mountain is bad.
-- Finding Stars + Air Flower = Too Easy
+- Find The Stars + Air Flower = Too Easy
 - Good Morning + Air Flower = Way Too Easy
 - Ice Crusher Mayhem is like a troll level at the beginning "puzzle". Not fun, just annoying.
 - The Haywire that unlocks the door in Ice Crushers is weird and has nothing to do with the rest of the level, it just wastes your time.
@@ -23,18 +23,20 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 - Should the crystal in Quick Level serve a purpose? My idea is that you need to collect 1 crystal in World 1, World 2 and World 3 to unlock the pyramid in World 3.
 - Snow Fortress is bad but might be fixable.
 - Where's the Jumpy that was at the beginning of Jumping And Bouncing? Why isn't it there?
-- The Icy Castle is still too difficult, the invisible walls in the Skullyhop fight things shouldn't be invisible
-- The Yeti is halfway insie the ground when he's defeated. That's not good.
+- The Icy Castle is still too difficult and the invisible walls in the Skullyhop fight things shouldn't be invisible
+- The Yeti is halfway insie the ground when he's defeated. That's not good because at that point, shouldn't he be in a grave? :3 (this is a joke)
 
 # Bugs
 - I have no idea how I didn't catch this before release of PepperTux Milestone 1.6 (or 1.5, maybe it wasn't in those but is in the new version?) but orange (and purple) Bonus Blocks are broken.
-- I believe this is a problem with Milestone 2 but Tux's idle animation is broken. It should probably be fixed now.
+- I believe this is a problem with Milestone 2 but Tux's idle animation is broken. It should probably be fixed soon, but there shouldn't be a focus on fixing bugs right now, as levels, art and music are a much larger focus.
 
 # Art
 - Tux should have a better backflip animation, but I have no idea how to even begin to draw that.
 - Tux should have a crawling animation, but I have no idea how to even begin to draw that.
 - Tux should have a walk-to-run transition animation, but I have no idea how to even begin to draw that.
 - Small Tux should? have a run animation, but I really don't want to modify every frame of the old SuperTux running animation for Tux just to do that.
+- Why is the icon same as SuperTux? Did I really not even think to replace it before Milestone 1.5?
 
 # Misc
 - The wiki should be a repository, although I'm not sure how that would be done exactly...
+- There should be an add-on repository for any official PepperTux add-ons (and if any fanmade peppertux add-ons are made, they can be added there too, although i doubt there would be a fanmade peppertux add-on. there wouldn't be much "making sure the quality of the levels of the add-on are good" at all if anyone is interested)
