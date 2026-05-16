@@ -39,4 +39,5 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 
 # Misc
 - The wiki should be a repository, although I'm not sure how that would be done exactly...
-- There should be an add-on repository for any official PepperTux add-ons (and if any fanmade peppertux add-ons are made, they can be added there too, although i doubt there would be a fanmade peppertux add-on. there wouldn't be much "making sure the quality of the levels of the add-on are good" at all if anyone is interested)
+
+[There is an add-on repository now, so this part has been removed]
