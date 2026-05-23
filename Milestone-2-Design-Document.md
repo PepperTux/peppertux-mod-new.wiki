@@ -1,3 +1,5 @@
+All the Milestone [NUMBER] Design Documents are outdated!
+
 # Overview
 The goal of PepperTux Milestone 2 is to add another island to the game, the Forest Island! Or Rooted Forest? I'm honestly not sure right now.
 
