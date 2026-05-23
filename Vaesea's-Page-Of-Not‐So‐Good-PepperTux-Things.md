@@ -11,7 +11,7 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 - The levels are pretty boring, no fun scripting to be seen anywhere... not sure I could fix this by myself.
 - Night Mountain is bad.
 - Find The Stars + Air Flower = Too Easy but it could stay that way
-- [This has been removed since it's about a removed level]
+- [Fixed]
 - Ice Crusher Mayhem is like a troll level at the beginning "puzzle". Not fun, just annoying.
 - [Fixed]
 - [Fixed]
@@ -24,11 +24,11 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 - [Fixed]
 - [Fixed]
 - The Icy Castle is still too difficult and the invisible walls in the Skullyhop fight things shouldn't be invisible
-- The Yeti is halfway insie the ground when he's defeated. That's not good because at that point, shouldn't he be in a grave? :3 (this is a joke)
 
 # Bugs
-[This was originally about Orange / Purple Bonus Blocks, but those have been fixed, so there's no point in this being here anymore]
+[Fixed]
 - I believe this is a problem with Milestone 2 but Big Tux's idle animation is broken. It should probably be fixed soon, but there shouldn't be a focus on fixing bugs right now, as levels, art and music are a much larger focus.
+- The Yeti is halfway insie the ground when he's defeated. That's not good because at that point, shouldn't he be in a grave? :3 (this is a joke)
 
 # Art
 - Tux should have a better backflip animation, but I have no idea how to even begin to draw that.
@@ -39,4 +39,4 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 
 # Misc
 - The wiki should be a repository, although I'm not sure how that would be done exactly...
-- [There is an add-on repository now, so this part has been removed]
+- [Fixed]
