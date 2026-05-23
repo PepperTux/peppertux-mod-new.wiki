@@ -1,3 +1,5 @@
+All the Milestone [NUMBER] Design Documents are outdated!
+
 # Information
 This milestone design document is outdated! Please read the new one instead (when it's made)
 
