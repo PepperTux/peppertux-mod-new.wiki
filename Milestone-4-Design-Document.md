@@ -1,3 +1,5 @@
+All the Milestone [NUMBER] Design Documents are outdated!
+
 # Overview
 The goal of Milestone 4 is to add the final main world, Snow Mountain, to PepperTux.
 
