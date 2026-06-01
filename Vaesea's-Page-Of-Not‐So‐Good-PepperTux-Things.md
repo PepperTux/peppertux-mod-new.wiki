@@ -27,7 +27,7 @@ This is a list of problems that I have about PepperTux which I'll probably fix.
 
 # Bugs
 - [Fixed]
-- I believe this is a problem with Milestone 2 but Big Tux's idle animation is broken. It should probably be fixed soon, but there shouldn't be a focus on fixing bugs right now, as levels, art and music are a much larger focus.
+- [Fixed]
 - The Yeti is halfway insie the ground when he's defeated. That's not good because at that point, shouldn't he be in a grave? :3 (this is a joke)
 
 # Art
