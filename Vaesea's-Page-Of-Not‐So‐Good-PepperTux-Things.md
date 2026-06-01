@@ -3,11 +3,11 @@
 This is a list of problems that I have about PepperTux which I'll probably fix.
 
 # Levels
-- Why was swimming in most levels an after-thought?? This is most obvious in A Small Mountain and that one Icy Island cave level (not the cave exit level)
+- Why was swimming in most levels an after-thought? This is most obvious in A Small Mountain and that one Icy Island cave level (not the cave exit level)
 - The Menu level should be changed.
 - Trampolines And Hills should really have the pipe with the wind have a sign over it. The wind is almost invisible.
 - Talking about Trampolines And Hills, the final secret area is very scary to get out of because of the jump you need to do. That secret area should either be entirely removed or entirely redone.
-- Platforms In The Unswimmable River is bad and should be moved to some sort of bonus world.
+- [Half Fixed, PITUS should be added to a bonus world]
 - The levels are pretty boring, no fun scripting to be seen anywhere... not sure I could fix this by myself.
 - Night Mountain is bad.
 - Find The Stars + Air Flower = Too Easy but it could stay that way
